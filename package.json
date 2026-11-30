@@ -1,0 +1,44 @@
+{
+  "name": "luau-lens",
+  "version": "0.1.0",
+  "description": "MCP server and CLI that finds exploit holes, DataStore mistakes and backdoors in Roblox Luau: unvalidated remotes, client-chosen rewards, unprotected saves, require-by-ID.",
+  "type": "module",
+  "bin": {
+    "luau-lens": "dist/cli.js",
+    "luau-lens-mcp": "dist/mcp.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "tsc",
+    "test": "tsc && node --test \"test/*.test.mjs\""
+  },
+  "keywords": [
+    "roblox",
+    "luau",
+    "mcp",
+    "security",
+    "lint",
+    "datastore",
+    "anti-exploit"
+  ],
+  "author": "isaiahagi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/isaiahagi/luau-lens.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "22.18.0",
+    "typescript": "5.9.3"
+  }
+}
